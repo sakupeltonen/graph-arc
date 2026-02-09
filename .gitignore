@@ -1,0 +1,26 @@
+# Conda environment files
+*.conda
+*.pyc
+__pycache__/
+envs/
+.vscode/
+batch_jobs/
+.DS_Store
+
+# Keep `datasets/` and its subfolders, but ignore their contents
+datasets/*/*
+old_datasets/*
+evaluation_data/*
+old_evaluation_data/*
+visualizations/*
+visualizations_scaling/*
+visualizations_legacy/*
+visualizations_legacy_old/*
+visualizations_scaling_by_task
+visualizations_testing
+*.tar
+*.tar.gz
+llm-inference/results/*
+llm-inference/prompts/*
+llm-inference/prompts_old/*
+exploration.py

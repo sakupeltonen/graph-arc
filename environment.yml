@@ -1,0 +1,19 @@
+name: graph_arc
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - networkx
+  - matplotlib
+  - scipy
+  - openai
+  - python-dotenv
+  - pandas
+  - google-generativeai
+  - pytorch
+  - tqdm
+  - seaborn
+  - pip:
+      - google-genai>=1.27
